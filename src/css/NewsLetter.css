@@ -1,0 +1,158 @@
+.news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 100px auto;
+    padding: 60px 20px;
+    background: linear-gradient(180deg,#c99dcce0 0%, #e1ffea65 60%);
+    position: relative;
+    z-index: 1;
+}
+
+.news h1{
+    color: #454545;
+    font-size: 55px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.news p{
+    color: #454545;
+    font-size: 20px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.news div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(169, 169, 169, 0.304);
+    width: 730px;
+    max-width: 90%;
+    height: 70px;
+    border-radius: 80px;
+    border:1px solid #e3e3e3;
+    overflow: hidden;
+}
+
+.news input{
+    flex: 1;
+    margin-left: 30px;
+    border: none;
+    outline: none;
+    background-color: rgba(243, 241, 241, 0.075);
+    color:black;
+    font-size: 16px;
+}
+
+.news div button{
+    width: 210px;
+    height: 70px;
+    border: none;
+    border-radius: 80px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+@media (max-width: 1024px) {
+
+    .news {
+        margin-top: 1600px;
+        padding: 50px 20px;
+    }
+
+    .news h1 {
+        font-size: 45px;
+    }
+
+    .news p {
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .news div {
+        width: 650px;
+        height: 65px;
+    }
+
+    .news input {
+        font-size: 15px;
+        margin-left: 25px;
+    }
+
+    .news div button {
+        width: 180px;
+        height: 65px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .news {
+        margin-top: 1900px;
+        padding: 40px 15px;
+    }
+
+    .news h1 {
+        font-size: 36px;
+    }
+
+    .news p {
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    .news div {
+        width: 90%;
+        height: 60px;
+    }
+
+    .news input {
+        font-size: 14px;
+        margin-left: 20px;
+    }
+
+    .news div button {
+        width: 150px;
+        height: 60px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .news {
+        margin-top: 4000px;
+        padding: 30px 10px;
+    }
+
+    .news h1 {
+        font-size: 28px;
+    }
+
+    .news p {
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    .news div {
+        width: 95%;
+        height: 55px;
+    }
+
+    .news input {
+        font-size: 13px;
+        margin-left: 15px;
+    }
+
+    .news div button {
+        width: 120px;
+        height: 55px;
+        font-size: 13px;
+    }
+}
